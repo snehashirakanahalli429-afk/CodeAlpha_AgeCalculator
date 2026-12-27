@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="calculator">
+            <h1>Age Calculator</h1>
+
+            <p class="description">
+                Calculate your exact age in years, months and days.
+            </p>
+
+            <label for="dob">Enter Your Date of Birth</label>
+
+            <input type="date" id="dob">
+
+            <button id="calculateBtn">
+                Calculate Age
+            </button>
+
+            <div id="result" class="result">
+                <h2>Your Age</h2>
+                <div class="age-output">
+                    <div class="age-box">
+                        <span id="years">--</span>
+                        <p>Years</p>
+                    </div>
+
+                    <div class="age-box">
+                        <span id="months">--</span>
+                        <p>Months</p>
+                    </div>
+
+                    <div class="age-box">
+                        <span id="days">--</span>
+                        <p>Days</p>
+                    </div>
+                </div>
+            </div>
+
+            <p id="error" class="error"></p>
+
+        </div>
+
+        <footer>
+            <p>Designed with HTML, CSS & JavaScript</p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
